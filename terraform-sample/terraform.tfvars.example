@@ -1,0 +1,20 @@
+resource_group_name = "dagrg-prd-rg-01"
+location            = "swedencentral"
+name_prefix         = "dagrg-prd"
+
+# Replace with your Microsoft Entra admin group object ID(s).
+aks_admin_group_object_ids = [
+  "ef52d9e7-e5a8-4202-849e-fa2663580033"
+]
+
+tags = {
+  environment = "prd"
+  workload    = "aks-automatic"
+  managedBy   = "terraform"
+}
+
+# Optional overrides (defaults already exist in variables.tf).
+# vnet_address_space                = ["10.210.0.0/16"]
+# subnet_aks_api_address_prefixes   = ["10.210.0.0/28"]
+# subnet_aks_nodes_address_prefixes = ["10.210.1.0/26"]
+# subnet_aks_pods_address_prefixes  = ["10.211.0.0/16"]
